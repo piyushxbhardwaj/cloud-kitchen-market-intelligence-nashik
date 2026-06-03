@@ -1,0 +1,20 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Locally Generated Database
+Experifo_Assessment/SQL/market_intelligence.db
+
+# Zip Archives
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

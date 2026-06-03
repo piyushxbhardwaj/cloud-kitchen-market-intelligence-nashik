@@ -1,0 +1,51 @@
+Restaurant Name,Item Name,Category,Price,Is Bestseller,Bestseller Reasoning
+Hotel Curry Leaves,Paneer Tikka Masala,Main Course,280,True,Most popular North Indian gravy dish ordered by family groups.
+Hotel Curry Leaves,Veg Diwani Handi,Main Course,260,False,Rich mixed veg gravy styled dish.
+Hotel Curry Leaves,Dal Tadka,Main Course,180,False,"Yellow lentils tempered with ghee, cumin and spices."
+Hotel Curry Leaves,Butter Naan,Breads,50,True,"Crucial accompaniment for main course gravies, high volume."
+Hotel Curry Leaves,Jeera Rice,Rice,150,False,Basmati rice tempered with cumin seeds.
+Hotel Curry Leaves,Masala Dosa,South Indian,120,True,"Top breakfast/evening snack item, highly rated."
+Hotel Curry Leaves,Veg Biryani,Rice,240,False,Slow-cooked aromatic basmati rice with vegetables.
+Hotel Curry Leaves,Spring Roll,Starters,180,False,Crispy fried rolls filled with spiced vegetables.
+Hotel Curry Leaves,Veg Crispy,Starters,220,False,Batter-fried vegetables tossed in spicy sauce.
+Hotel Curry Leaves,Veg Manchurian,Starters,200,False,"Vegetable dumplings in tangy sauce, popular Chinese starter."
+Durga Café,Special Cold Coffee,Beverages,60,True,"Legendary creamy, thick cold coffee. The absolute signature product with extremely high daily volume."
+Durga Café,Chocolate Cold Coffee,Beverages,85,False,Variant of signature cold coffee with chocolate syrup.
+Durga Café,Cad-B Shake,Beverages,90,True,Thick premium chocolate shake popular among students.
+Durga Café,Veg Grilled Sandwich,Sandwiches,70,True,"Affordable, quick snack toasted with veggies and butter."
+Durga Café,Cheese Garlic Bread,Snacks,80,False,Toasted bread with garlic butter and melted cheese.
+Durga Café,Veg Cheese Burger,Burgers,75,False,Classic veg patty burger with cheese slice.
+Durga Café,French Fries,Snacks,60,False,Salted golden potato fries served with ketchup.
+Durga Café,Masala Maggi,Noodles,50,True,"Instant comfort food, highly demanded by nearby hostel students."
+Durga Café,Cheese Chilli Toast,Snacks,80,False,Spicy green chillies and cheese spread on bread toast.
+Durga Café,Paneer Patty Burger,Burgers,90,False,Crispy paneer burger at an affordable student price point.
+New Sayantara,Sabudana Vada (2 pcs),Snacks,60,True,Iconic crispy deep-fried sago patties served with a special peanut-cucumber chutney. Renowned city-wide.
+New Sayantara,Sabudana Khichdi,Snacks,65,False,Sautéed soaked sago pearls with potatoes and crushed peanuts.
+New Sayantara,Batata Vada (2 pcs),Snacks,40,False,Traditional spiced potato fritters in gram flour batter.
+New Sayantara,Kothimbir Vadi,Snacks,50,False,Steamed and fried coriander-gram flour cakes.
+New Sayantara,Aluvadi,Snacks,50,False,"Spiced colocasia leaf rolls, sliced and fried."
+New Sayantara,Pohe,Breakfast,35,True,"Flattened rice cooked with turmeric, onions, and mustard seeds. High volume morning breakfast."
+New Sayantara,Upma,Breakfast,35,False,Roasted semolina porridge cooked with vegetables and spices.
+New Sayantara,Misal Pav,Breakfast,80,True,Spicy moth bean sprout curry served with bread. Very popular local delicacy.
+New Sayantara,Sweet Lassi,Beverages,50,False,Thick sweetened yogurt beverage served chilled.
+New Sayantara,Kokum Sharbat,Beverages,30,False,Refreshing cooling drink made from wild mangosteen extract.
+The Belgian Waffle Co.,Triple Chocolate Waffle,Waffles,160,True,"Ultimate chocolate indulgence featuring dark, milk, and white chocolate fillings. Customer favorite."
+The Belgian Waffle Co.,Naked Nutella Waffle,Waffles,180,True,Classic warm waffle smothered with premium Nutella spread. Highly demanded premium item.
+The Belgian Waffle Co.,Kiki & Oreo Cream Waffle,Waffles,150,False,Waffle loaded with crushed Oreo cookies and vanilla cream.
+The Belgian Waffle Co.,Red Velvet Waffle,Waffles,160,False,Visually appealing red velvet waffle with cream cheese filling.
+The Belgian Waffle Co.,Belgian Chocolate Milk Waffle,Waffles,140,False,Standard sweet waffle with classic milk chocolate sauce.
+The Belgian Waffle Co.,Butterscotch Crunch Waffle,Waffles,120,False,Crispy waffle spread with butterscotch sauce and nuts.
+The Belgian Waffle Co.,Maple Butter Waffle,Waffles,100,False,Traditional warm waffle with classic maple syrup and butter.
+The Belgian Waffle Co.,Chocolate Shake,Beverages,140,False,Creamy milk shake blended with chocolate fudge.
+The Belgian Waffle Co.,Nutella Shake,Beverages,170,False,Premium shake loaded with Nutella and ice cream.
+The Belgian Waffle Co.,Rocky Road Waffle,Waffles,170,False,"Waffle topped with chocolate sauce, marshmallows, and nuts."
+Behrouz Biryani,Lazeez Bhuna Murgh Biryani,Biryani,420,True,Boneless bhuna chicken layered with long-grain basmati rice. Heavily ordered item with high brand recall.
+Behrouz Biryani,Subz-e-Falafel Biryani,Biryani,350,False,Vegetarian option with spiced falafel tikkis and aromatic rice.
+Behrouz Biryani,Dum Gosht Biryani (Mutton),Biryani,550,True,Premium slow-cooked mutton biryani representing authentic royal flavor. Highest price point but highly rated.
+Behrouz Biryani,Murgh Keema Kefta Biryani,Biryani,440,False,Minced chicken meatballs cooked with premium biryani spices.
+Behrouz Biryani,Paneer Subz Biryani,Biryani,370,False,Rich paneer cubes and fresh vegetables layered with spiced rice.
+Behrouz Biryani,Zaikedaar Paneer Biryani,Biryani,380,True,"Spiced paneer cooked in bhuna spices, layered with basmati rice."
+Behrouz Biryani,Falafel Tikkis (6 pcs),Starters,180,False,Crispy Middle-Eastern chickpea patties served with sauce.
+Behrouz Biryani,Murgh Reshmi Kebab,Starters,250,False,Creamy boneless chicken kebabs grilled till tender.
+Behrouz Biryani,Mint Raita,Sides,40,False,Spiced yogurt condiment with fresh mint flavor.
+Behrouz Biryani,Gulab Jamun (2 pcs),Desserts,80,False,Soft warm flour dumplings soaked in sweet cardamom sugar syrup.

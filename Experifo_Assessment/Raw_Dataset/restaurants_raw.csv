@@ -1,0 +1,40 @@
+Restaurant Name,Cuisine(s),Rating,Number of Reviews,Cost for Two,Locality,Delivery Time,Restaurant Type
+Hotel Curry Leaves,"North Indian, South Indian, Chinese, Veg",4.1,1250,₹650 for two,College Road,25 mins,Dine-In
+Pancham Hotel,"North Indian, Maharashtrian, Veg",4.2,850,₹600 for two,College Road,30 mins,Dine-In
+Tomato's,"Continental, Mexican, Asian, Italian",3.8,1450,₹1800 for two,College Road,40 mins,Dine-In
+Tamara,"North Indian, Multi-cuisine",4.2,950,₹1050 for two,College Road,35 mins,Dine-In
+Durga Café,"Fast Food, Beverages, Coffee",4.3,3200,₹200 for two,College Road,20 mins,Dine-In
+Cafe Creme,"Desserts, Beverages, Shakes",4.0,450,₹300 for two,College Road,25 mins,Dine-In
+Dairy Don,"Ice cream, Shakes, Desserts",4.2,680,₹250 for two,College Road,20 mins,Dine-In
+Viju's Dabeli & Sandwich,"Street Food, Fast Food",4.4,2800,₹150 for two,College Road,15 mins,Dine-In
+Shoukin Bhelpuri Center,"Street Food, Chaat",4.1,540,₹120 for two,College Road,15 mins,Dine-In
+Chai Ketali,"Cafe, Tea, Fast Food",4.2,720,₹250 for two,College Road,22 mins,Dine-In
+Sagar Sweet,"Sweets, Desserts, Fast Food",4.0,1100,₹300 for two,College Road,20 mins,Dine-In
+New Sayantara,"Sweets, Desserts, Fast Food, Maharashtrian",4.5,1950,₹200 for two,College Road,18 mins,Dine-In
+Bholej Rock And Rolls,"Fast Food, Rolls, Wraps",4.1,380,₹250 for two,College Road,22 mins,Dine-In
+Hakka Tikka,"Chineese, Asian",3.9,290,₹400 for two,College Road,30 mins,Dine-In
+Mister Sandwich,"Fast Food, Sandwiches",4.0,310,₹250 for two,College Road,22 mins,Dine-In
+Baker's Den,"Bakery, Desserts",4.1,210,₹350 for two,College Road,25 mins,Dine-In
+Nandan,"Sweets, Street Food, North Indian",4.1,1400,₹300 for two,College Road,24 mins,Dine-In
+Al Arabian Express,"Arabian, Lebanese, Rolls",4.2,980,₹500 for two,College Road,28 mins,Dine-In
+Maratheshahi Darbar,"Maharashtrian, North Indian",4.0,640,₹700 for two,College Road,35 mins,Dine-In
+Flying Monk,"Asian, Chinese, Fusion",4.3,890,₹1100 for two,College Road,35 mins,Dine-In
+Mughal's Hotel,"Mughlai, North Indian, Seafood",4.1,1150,₹900 for two,College Road,32 mins,Dine-In
+Swad Foods,"Maharashtrian, North Indian, Chineese",3.9,730,₹500 for two,College Road,28 mins,Dine-In
+Beyond Temptation,"Desserts, Shakes, Fast Food",4.1,580,₹300 for two,College Road,22 mins,Dine-In
+Coogi Cafe,"Cafe, Fast Food, Italian",4.2,410,₹600 for two,College Road,30 mins,Dine-In
+Cafe Coffee Day,"Cafe, Coffee, Desserts",4.0,1200,₹700 for two,College Road,25 mins,Dine-In
+Coffee Club,"Cafe, Coffee, Sandwiches",3.8,280,₹450 for two,College Road,28 mins,Dine-In
+The Belgian Waffle Co.,"Waffles, Desserts, Beverages",4.4,1150,₹300 for two,College Road,20 mins,Dine-In
+12-TO-12,"Cafe, Fast Food, Snacks",3.7,190,₹350 for two,College Road,25 mins,Dine-In
+Pizza Hut,"Pizza, Fast Food, Italian",4.0,1850,₹800 for two,College Road,30 mins,Dine-In
+Domino's Pizza,"Pizza, Fast Food, Italian",4.2,3400,₹600 for two,College Road,25 mins,Dine-In
+Behrouz Biryani,"Biryani, Mughlai",4.3,820,₹700 for two,College Road,35 mins,Cloud Kitchen
+Faasos,"Fast Food, Rolls, Wraps",4.1,940,₹400 for two,College Road,28 mins,Cloud Kitchen
+Oven Story Pizza,"Pizza, Fast Food, Italian",4.1,780,₹600 for two,College Road,30 mins,Cloud Kitchen
+Sweet Truth,"Desserts, Bakery",4.0,230,₹300 for two,College Road,22 mins,Cloud Kitchen
+The Good Bowl,"North Indian, Bowls, Fast Food",4.0,340,₹400 for two,College Road,26 mins,Cloud Kitchen
+Durga Café,"Fast Food, Beverages, Coffee",4.3,3200,₹200 for two,College Road,20 mins,Dine-In
+Viju's Dabeli and Sandwich,"Street Food, Fast Food",4.4 star,2800,150,College Road,15,Dine-In
+Sippers Choice Cafe,"Beverages, Cafe",NEW,0,₹250/-,College Road,22 mins,Dine-In
+Belgian Waffle Station,"Waffles, Desserts",,,₹200,College Road,25,Unknown
